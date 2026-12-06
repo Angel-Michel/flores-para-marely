@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 620" role="img" aria-labelledby="title desc">
+  <title id="title">Doce rosas rojas para Marely con Robin</title>
+  <desc id="desc">Ilustración de un ramo abundante de rosas rojas en papel marfil, junto a Robin con su antifaz rojo y capa amarilla.</desc>
+  <defs>
+    <linearGradient id="petal" x1=".05" y1=".1" x2=".95" y2=".9"><stop stop-color="#ff9aa5"/><stop offset=".28" stop-color="#ed3155"/><stop offset=".68" stop-color="#bf123d"/><stop offset="1" stop-color="#650a2b"/></linearGradient>
+    <radialGradient id="heart"><stop stop-color="#ff8b9b"/><stop offset=".34" stop-color="#d71948"/><stop offset="1" stop-color="#710a2b"/></radialGradient>
+    <linearGradient id="stem" x1="0" x2="1"><stop stop-color="#174b35"/><stop offset=".45" stop-color="#7eae69"/><stop offset="1" stop-color="#17452f"/></linearGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b1ce79"/><stop offset=".5" stop-color="#4f8e4d"/><stop offset="1" stop-color="#1e5135"/></linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2=".5"><stop stop-color="#c88f88"/><stop offset=".25" stop-color="#fff0e1"/><stop offset=".52" stop-color="#e4bcb0"/><stop offset=".78" stop-color="#fff5e8"/><stop offset="1" stop-color="#b97978"/></linearGradient>
+    <linearGradient id="cape" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffe897"/><stop offset=".55" stop-color="#e7b94e"/><stop offset="1" stop-color="#a76a25"/></linearGradient>
+    <linearGradient id="tunic" x1="0" x2="1"><stop stop-color="#9d2037"/><stop offset=".48" stop-color="#e44848"/><stop offset="1" stop-color="#80182f"/></linearGradient>
+    <linearGradient id="skin" x1="0" x2="1"><stop stop-color="#f5c89c"/><stop offset="1" stop-color="#c98663"/></linearGradient>
+    <filter id="shadow" x="-.4" y="-.4" width="1.8" height="1.9"><feGaussianBlur in="SourceAlpha" stdDeviation="4"/><feOffset dy="5"/><feComponentTransfer><feFuncA type="linear" slope=".32"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <g id="petal-shape"><path d="M0 2C-8-2-34-12-31-34c2-17 20-20 29-7C11-61 33-47 27-27 23-11 8-2 0 2Z" fill="url(#petal)" stroke="#ff8292" stroke-opacity=".42" stroke-width="1.3"/><path d="M-5-8C-20-18-19-32-8-41" fill="none" stroke="#ffd0d0" stroke-opacity=".34" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="rose" filter="url(#shadow)">
+      <circle r="41" fill="#850b30"/>
+      <g opacity=".98"><use href="#petal-shape" transform="rotate(0) scale(1.12)"/><use href="#petal-shape" transform="rotate(45) scale(1.12)"/><use href="#petal-shape" transform="rotate(90) scale(1.12)"/><use href="#petal-shape" transform="rotate(135) scale(1.12)"/><use href="#petal-shape" transform="rotate(180) scale(1.12)"/><use href="#petal-shape" transform="rotate(225) scale(1.12)"/><use href="#petal-shape" transform="rotate(270) scale(1.12)"/><use href="#petal-shape" transform="rotate(315) scale(1.12)"/></g>
+      <g><use href="#petal-shape" transform="rotate(15) scale(.72)"/><use href="#petal-shape" transform="rotate(75) scale(.72)"/><use href="#petal-shape" transform="rotate(135) scale(.72)"/><use href="#petal-shape" transform="rotate(195) scale(.72)"/><use href="#petal-shape" transform="rotate(255) scale(.72)"/><use href="#petal-shape" transform="rotate(315) scale(.72)"/></g>
+      <g><use href="#petal-shape" transform="rotate(30) scale(.39)"/><use href="#petal-shape" transform="rotate(102) scale(.39)"/><use href="#petal-shape" transform="rotate(174) scale(.39)"/><use href="#petal-shape" transform="rotate(246) scale(.39)"/><use href="#petal-shape" transform="rotate(318) scale(.39)"/></g>
+      <path d="M-10 4c-2-12 12-20 20-12 8 9-2 20-12 17-10-2-12-13-5-18 6-5 14-2 15 4" fill="none" stroke="#ffb0b5" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <g id="leaf-shape"><path d="M0 0C-12-21-11-45 1-54 18-36 18-15 0 0Z" fill="url(#leaf)" stroke="#c7da91" stroke-opacity=".65" stroke-width="1.4"/><path d="M0-2 1-48" stroke="#d4e2a5" stroke-opacity=".7" stroke-width="1.5"/></g>
+  </defs>
+  <ellipse cx="365" cy="574" rx="232" ry="21" fill="#100811" opacity=".4"/>
+  <g fill="none" stroke="url(#stem)" stroke-width="8" stroke-linecap="round">
+    <path d="M343 440C330 342 205 278 198 142"/><path d="M350 442C342 345 267 253 270 106"/><path d="M357 440C354 333 329 229 345 82"/><path d="M366 440C375 328 404 227 415 98"/><path d="M374 440C399 344 490 263 492 144"/><path d="M380 440C418 344 546 303 553 193"/><path d="M336 442C302 359 174 330 160 226"/><path d="M388 442C444 363 580 359 598 245"/><path d="M348 442C318 341 230 316 229 208"/><path d="M371 442C363 339 358 285 365 184"/><path d="M392 442C428 355 523 330 525 214"/><path d="M330 442C290 367 208 372 188 274"/>
+  </g>
+  <g>
+    <use href="#leaf-shape" transform="translate(237 298) rotate(-54) scale(.78)"/><use href="#leaf-shape" transform="translate(264 334) rotate(45) scale(.82)"/><use href="#leaf-shape" transform="translate(319 294) rotate(-48) scale(.77)"/><use href="#leaf-shape" transform="translate(338 355) rotate(43) scale(.83)"/><use href="#leaf-shape" transform="translate(410 298) rotate(48) scale(.8)"/><use href="#leaf-shape" transform="translate(445 337) rotate(-48) scale(.85)"/><use href="#leaf-shape" transform="translate(500 307) rotate(50) scale(.78)"/><use href="#leaf-shape" transform="translate(529 374) rotate(-53) scale(.87)"/><use href="#leaf-shape" transform="translate(205 360) rotate(-50) scale(.75)"/><use href="#leaf-shape" transform="translate(468 386) rotate(49) scale(.74)"/><use href="#leaf-shape" transform="translate(300 383) rotate(-55) scale(.7)"/><use href="#leaf-shape" transform="translate(395 375) rotate(50) scale(.7)"/>
+  </g>
+  <g><use href="#rose" x="198" y="137"/><use href="#rose" x="270" y="103"/><use href="#rose" x="345" y="80"/><use href="#rose" x="420" y="99"/><use href="#rose" x="493" y="141"/><use href="#rose" x="160" y="220"/><use href="#rose" x="235" y="202"/><use href="#rose" x="313" y="187"/><use href="#rose" x="390" y="190"/><use href="#rose" x="468" y="206"/><use href="#rose" x="548" y="226"/><use href="#rose" x="356" y="270"/></g>
+  <g filter="url(#shadow)">
+    <path d="M126 337 624 337 526 572 231 572Z" fill="url(#paper)" stroke="#fff3e7" stroke-width="4"/>
+    <path d="m126 337 248 49-143 186Z" fill="#fff4e8" opacity=".48"/><path d="m624 337-248 49 150 186Z" fill="#8b4c58" opacity=".22"/><path d="M126 337c83 20 165 22 248 0 83 22 165 20 250 0" fill="none" stroke="#fff6ed" stroke-width="8" opacity=".8"/>
+    <path d="M302 445c-46 1-69 18-57 38 15 22 69 18 93-1 14-11 7-27-10-27-18 0-26 17-13 26 22 16 79 5 88-14 7-15-11-24-34-22" fill="none" stroke="#a52648" stroke-width="12" stroke-linecap="round"/><path d="m366 437 13-18 14 18-14 20Z" fill="#bb3554"/><path d="M380 418c-20-24 10-32 14-16 6-17 32-6 0 17" fill="none" stroke="#a52648" stroke-width="4"/>
+  </g>
+  <g transform="translate(604 330)" filter="url(#shadow)">
+    <path d="M-34 66-75 236-36 220-12 98M34 66 75 236 37 220 12 98" fill="url(#cape)" stroke="#ffe9a2" stroke-width="3"/>
+    <path d="M-18 171h16l-4 77h-29l3-57M7 171h16l14 77H8l-3-57" fill="#27805b"/><path d="M-34 236h34v19h-49c-8 0-6-14 15-19m41 0h33c15 8 16 19 6 19H11Z" fill="#74253e"/>
+    <path d="M-42 76h84l16 96H-57Z" fill="url(#tunic)" stroke="#ff9e83" stroke-width="3"/><path d="M-53 87-74 163l19 12 29-68M53 87l21 76-20 12-29-68" fill="#27805b"/><path d="M-77 158q-15 14-4 24l13-4 11-20m105 0q15 14 4 24l-13-4-11-20" fill="#357e59"/>
+    <path d="M-20 124h40l-7 19H-13Z" fill="#edc867"/><text x="0" y="142" text-anchor="middle" font-family="Georgia,serif" font-size="26" font-weight="bold" fill="#fff0a0">R</text><path d="M-37 174h74" stroke="#f7d46c" stroke-width="9"/><circle cy="178" r="7" fill="#fff0a0"/>
+    <ellipse cy="35" rx="38" ry="43" fill="url(#skin)"/><path d="M-40 35Q-47-22 0-21 46-20 40 35L25 21H-25Z" fill="#15141b"/><path d="M-41 28q19-12 41-4 23-8 41 4l-9 21-24-8-8 13-8-13-24 8Z" fill="#bd173b" stroke="#ff747b" stroke-width="2"/><ellipse cx="-18" cy="34" rx="5" ry="3" fill="#fff4d2"/><ellipse cx="18" cy="34" rx="5" ry="3" fill="#fff4d2"/><path d="M-8 50q8 5 16 0" fill="none" stroke="#7c423e" stroke-width="2"/>
+    <path d="M-34 5q4-30 34-29Q30-24 36 5L20-5H-20Z" fill="#17151b"/><path d="M-34 8q34 7 68 0" fill="none" stroke="#d6b33f" stroke-width="4"/>
+  </g>
+  <g fill="#ffe6a1"><path d="m87 135 5 13 13 5-13 5-5 13-5-13-13-5 13-5Z"/><path d="m669 264 4 10 10 4-10 4-4 10-4-10-10-4 10-4Z"/></g>
+</svg>
